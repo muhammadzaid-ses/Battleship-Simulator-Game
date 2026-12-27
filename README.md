@@ -1,5 +1,11 @@
 ![Battleship Simulator project banner](docs/project-banner.svg)
 
+## Project preview
+
+![Battleship portfolio illustration](https://github.com/muhammadzaid-ses/Portfolio-Website/raw/HEAD/src/art/cover-battleship.webp)
+
+*Project illustration from my portfolio; not a runtime screenshot.*
+
 # Battleship Game (C++)
 
 ## Overview
