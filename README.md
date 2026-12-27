@@ -1,3 +1,5 @@
+![Battleship Simulator project banner](docs/project-banner.svg)
+
 # Battleship Game (C++)
 
 ## Overview
@@ -165,3 +167,7 @@ Through this project, I gained practical experience in:
 Muhammad Zaid
 
 A C++ developer passionate about software development, problem solving, and game programming.
+
+
+---
+[More projects](https://github.com/muhammadzaid-ses) · [LinkedIn](https://www.linkedin.com/in/muhammad-zaid-8396353a8)
