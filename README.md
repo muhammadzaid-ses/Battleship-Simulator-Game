@@ -1,11 +1,5 @@
 ![Battleship Simulator project banner](docs/project-banner.svg)
 
-## Project preview
-
-![Battleship portfolio illustration](https://github.com/muhammadzaid-ses/Portfolio-Website/raw/HEAD/src/art/cover-battleship.webp)
-
-*Project illustration from my portfolio; not a runtime screenshot.*
-
 # Battleship Game (C++)
 
 ## Overview
@@ -13,6 +7,31 @@
 Battleship is a console-based strategy game developed in C++. The project allows users to play either against the computer or against another player on the same machine. Players place ships on a 10×10 grid and take turns attacking coordinates to locate and destroy enemy ships.
 
 The game includes score tracking, ship destruction detection, turn management, a persistent leaderboard, and a colored console interface for an enhanced user experience.
+
+## Project screens
+
+I placed five ships and played a turn against the computer. We each scored five points. The red X marks the hit on my ship.
+
+**First turn**
+
+[![Both players have five points. The computer hit the ship at row 8, column 0.](docs/screens/scores.webp)](docs/screens/scores.webp)
+
+<details>
+<summary>View main menu · ship placement</summary>
+
+**Main menu**
+
+[![Start a game, read the instructions or check the leaderboard.](docs/screens/menu.webp)](docs/screens/menu.webp)
+
+**Ship placement**
+
+[![Five ships are in position on the 10 × 10 board.](docs/screens/ships.webp)](docs/screens/ships.webp)
+
+</details>
+
+*This terminal capture uses a Linux adapter for Windows console colors, keyboard input and screen clearing.*
+
+[Project page](https://muhammad-zaid-folio.workspace-620377.chatgpt.site/projects/battleship) · [More projects](https://muhammad-zaid-folio.workspace-620377.chatgpt.site/projects)
 
 ---
 
